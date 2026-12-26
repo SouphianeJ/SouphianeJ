@@ -1,18 +1,14 @@
 {
   "user": "SouphianeJ",
   "source": "GitHub GraphQL API",
-  "fetched_at": "2026-12-25T21:59:09.255538Z",
+  "fetched_at": "2026-12-26T11:47:07.265685Z",
   "period": {
-    "from": "2025-12-26",
-    "to": "2026-12-25"
+    "from": "2025-12-27",
+    "to": "2026-12-26"
   },
-  "total_contributions": 10943,
-  "restricted_contributions": 10818,
+  "total_contributions": 10947,
+  "restricted_contributions": 10815,
   "days": [
-    {
-      "date": "2025-12-26",
-      "count": 3
-    },
     {
       "date": "2025-12-27",
       "count": 0
@@ -1467,7 +1463,11 @@
     },
     {
       "date": "2026-12-25",
-      "count": 6
+      "count": 12
+    },
+    {
+      "date": "2026-12-26",
+      "count": 1
     }
   ]
 }
